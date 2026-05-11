@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create List Modal</title>
+  <link rel="stylesheet" href="start.css">
+</head>
+<body>
+
+
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <span class="close" onclick="closeModal()">×</span>
+    <h1>Create new list</h1>
+
+    <input type="text" placeholder="Give it a name" maxlength="60" id="listName">
+    <p id="count">0/60</p>
+
+    <p class="desc">Add a description</p>
+
+    <label class="checkbox">
+      <input type="checkbox"> Make it private
+    </label>
+
+    <div class="buttons">
+      <button class="cancel" onclick="closeModal()">Cancel</button>
+      <button class="create" id="createBtn" disabled>Create</button>
+    </div>
+  </div>
+</div>
+
+<script src="start.js"></script>
+</body>
+</html>
